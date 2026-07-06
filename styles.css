@@ -1,0 +1,31 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing:border-box;
+}
+
+img{
+    width: 100%;
+    display: block;
+    
+}
+
+.Image{
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+    margin-right: 25vw;
+    margin-left: 25vw;
+
+}
+
+button{
+    background: linear-gradient(45deg, orange, green);
+    height: 13vh;
+    width: 100%;
+    color: white;
+    font-family: monospace;
+    font-size: large;
+    cursor: pointer;
+    
+
+}
